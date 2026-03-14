@@ -1,0 +1,1242 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تعرفة الموقع المؤسسي - Afya African Maternal Research & Innovation | باقات المؤسسي البحثي</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root {
+            --primary: #0284c7;
+            --primary-dark: #0369a1;
+            --accent: #0ea5e9;
+            --accent-light: #38bdf8;
+            --sky-50: #f0f9ff;
+            --sky-100: #e0f2fe;
+            --sky-200: #bae6fd;
+            --sky-600: #0284c7;
+            --sky-700: #0369a1;
+            --dark: #0f172a;
+            --text: #1e293b;
+            --text-muted: #475569;
+            --gradient: linear-gradient(135deg, #0ea5e9 0%, #0284c7 50%, #0369a1 100%);
+            --gold: linear-gradient(135deg, #38bdf8, #0ea5e9);
+            --shadow: 0 25px 50px -12px rgba(2, 132, 199, 0.15);
+            --shadow-card: 0 4px 6px -1px rgba(0, 0, 0, 0.06), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+            --radius: 16px;
+            --radius-lg: 24px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background: linear-gradient(180deg, #f0f9ff 0%, #e0f2fe 50%, #f0f9ff 100%);
+            color: var(--text);
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* خلفية متحركة - سماوية */
+        .bg-pattern {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(ellipse at 20% 20%, rgba(14, 165, 233, 0.12) 0%, transparent 50%),
+                radial-gradient(ellipse at 80% 80%, rgba(56, 189, 248, 0.08) 0%, transparent 50%),
+                radial-gradient(ellipse at 50% 50%, rgba(2, 132, 199, 0.06) 0%, transparent 70%);
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* الهيدر */
+        header {
+            text-align: center;
+            margin-bottom: 3rem;
+            padding: 2rem 0;
+        }
+
+        .badge {
+            display: inline-block;
+            background: var(--gradient);
+            color: white;
+            padding: 0.5rem 1.25rem;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            box-shadow: 0 4px 15px rgba(2, 132, 199, 0.35);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 0.5rem;
+            background: linear-gradient(135deg, #0369a1, #0284c7);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        header p {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+        }
+
+        /* البطاقة الرئيسية */
+        .package-card {
+            background: #ffffff;
+            border: 1px solid rgba(2, 132, 199, 0.2);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-card), 0 0 0 1px rgba(2, 132, 199, 0.08);
+            margin-bottom: 2rem;
+            animation: fadeUp 0.8s ease;
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* رأس البطاقة */
+        .package-header {
+            background: var(--gradient);
+            padding: 2.5rem 2rem;
+            text-align: center;
+            position: relative;
+            overflow: visible;
+        }
+
+        .package-header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.15'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            opacity: 0.6;
+        }
+
+        .package-header h2 {
+            font-size: 2rem;
+            font-weight: 800;
+            margin-bottom: 0.75rem;
+            position: relative;
+        }
+
+        .package-price {
+            font-size: 3rem;
+            font-weight: 800;
+            color: #ffffff;
+            text-shadow: 0 1px 2px rgba(0,0,0,0.1);
+            position: relative;
+        }
+
+        .package-price span {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: inherit;
+        }
+
+        .package-type {
+            margin-top: 1rem;
+            font-size: 1rem;
+            opacity: 0.95;
+        }
+
+        /* البطاقة المتقدمة */
+        .package-card.advanced .package-header {
+            background: linear-gradient(135deg, #0369a1 0%, #0284c7 40%, #0ea5e9 70%, #38bdf8 100%);
+        }
+
+        .package-card.advanced {
+            border-color: rgba(2, 132, 199, 0.35);
+            animation-delay: 0.2s;
+        }
+
+        .package-card.advanced .feature-item {
+            background: rgba(14, 165, 233, 0.06);
+            border-color: rgba(14, 165, 233, 0.2);
+        }
+
+        .package-card.advanced .feature-item:hover {
+            background: rgba(14, 165, 233, 0.12);
+        }
+
+        .package-card.advanced .details-table th {
+            background: rgba(14, 165, 233, 0.12);
+            color: #0369a1;
+        }
+
+        .package-card.advanced .details-table tr:hover {
+            background: rgba(14, 165, 233, 0.06);
+        }
+
+        .package-card.advanced .feature-icon {
+            background: linear-gradient(135deg, #0284c7, #0ea5e9);
+        }
+
+        /* البطاقة الشاملة */
+        .package-card.premium .package-header {
+            background: linear-gradient(135deg, #0c4a6e 0%, #0369a1 35%, #0284c7 70%, #0ea5e9 100%);
+        }
+
+        .package-card.premium {
+            border-color: rgba(2, 132, 199, 0.4);
+            animation-delay: 0.3s;
+            box-shadow: var(--shadow), 0 0 0 1px rgba(2, 132, 199, 0.15);
+        }
+
+        .package-card.premium .feature-item {
+            background: rgba(14, 165, 233, 0.08);
+            border-color: rgba(14, 165, 233, 0.25);
+        }
+
+        .package-card.premium .feature-item:hover {
+            background: rgba(14, 165, 233, 0.14);
+        }
+
+        .package-card.premium .details-table th {
+            background: rgba(14, 165, 233, 0.15);
+            color: #0369a1;
+        }
+
+        .package-card.premium .details-table tr:hover {
+            background: rgba(14, 165, 233, 0.08);
+        }
+
+        .package-card.premium .feature-icon {
+            background: linear-gradient(135deg, #0369a1, #0ea5e9);
+        }
+
+        .package-badge.premium-badge {
+            background: linear-gradient(135deg, #fff, #e0f2fe);
+            color: #0369a1;
+        }
+
+        .package-badge {
+            position: absolute;
+            top: 1rem;
+            left: 1rem;
+            background: rgba(255,255,255,0.95);
+            color: #0369a1;
+            padding: 0.35rem 0.9rem;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 800;
+            z-index: 2;
+        }
+
+        /* قسم الغرض */
+        .purpose-section {
+            padding: 2rem;
+            border-bottom: 1px solid rgba(2, 132, 199, 0.12);
+        }
+
+        .section-title {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            margin-bottom: 1.25rem;
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--primary-dark);
+        }
+
+        .section-title i {
+            font-size: 1.25rem;
+        }
+
+        .purpose-text {
+            color: var(--text-muted);
+            line-height: 2;
+            font-size: 1.05rem;
+        }
+
+        /* جدول التفاصيل */
+        .details-section {
+            padding: 2rem;
+        }
+
+        .details-table {
+            width: 100%;
+            border-collapse: collapse;
+            border-radius: var(--radius);
+            overflow: hidden;
+        }
+
+        .details-table tr {
+            border-bottom: 1px solid rgba(2, 132, 199, 0.1);
+            transition: background 0.2s;
+        }
+
+        .details-table tr:last-child {
+            border-bottom: none;
+        }
+
+        .details-table tr:hover {
+            background: rgba(14, 165, 233, 0.06);
+        }
+
+        .details-table th,
+        .details-table td {
+            padding: 1rem 1.25rem;
+            text-align: right;
+        }
+
+        .details-table th {
+            background: rgba(14, 165, 233, 0.1);
+            color: #0369a1;
+            font-weight: 700;
+            width: 35%;
+        }
+
+        .details-table td {
+            color: var(--text);
+            font-weight: 500;
+        }
+
+        .highlight-row td {
+            background: rgba(14, 165, 233, 0.12);
+            color: #0369a1;
+            font-weight: 700;
+            font-size: 1.1rem;
+        }
+
+        /* قائمة المميزات */
+        .features-section {
+            padding: 2rem;
+            background: rgba(240, 249, 255, 0.6);
+            border-top: 1px solid rgba(2, 132, 199, 0.1);
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            padding: 1rem;
+            background: #ffffff;
+            border-radius: 12px;
+            border: 1px solid rgba(14, 165, 233, 0.2);
+            transition: all 0.3s;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+        }
+
+        .feature-item:hover {
+            background: rgba(14, 165, 233, 0.06);
+            transform: translateX(-5px);
+            border-color: var(--primary);
+            box-shadow: 0 4px 12px rgba(2, 132, 199, 0.12);
+        }
+
+        .feature-icon {
+            width: 48px;
+            height: 48px;
+            background: var(--gradient);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .feature-icon i {
+            font-size: 1.25rem;
+            color: white;
+        }
+
+        .feature-text {
+            font-weight: 600;
+            color: var(--text);
+        }
+
+        /* قسم المهندس */
+        .engineer-section {
+            margin: 3rem 0;
+            padding: 0;
+        }
+
+        .engineer-section h2 {
+            text-align: center;
+            font-size: 1.75rem;
+            font-weight: 800;
+            color: var(--primary-dark);
+            margin-bottom: 2rem;
+        }
+
+        .engineer-section h2 i {
+            margin-left: 0.5rem;
+        }
+
+        .engineer-card {
+            background: #ffffff;
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-card), 0 0 0 1px rgba(2, 132, 199, 0.08);
+            border: 1px solid rgba(2, 132, 199, 0.2);
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0;
+        }
+
+        @media (max-width: 900px) {
+            .engineer-card {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .engineer-profile {
+            padding: 2.5rem;
+            background: linear-gradient(180deg, #f0f9ff 0%, #ffffff 100%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .engineer-avatar-wrap {
+            position: relative;
+            margin-bottom: 1.25rem;
+        }
+
+        .engineer-avatar {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid rgba(2, 132, 199, 0.3);
+            box-shadow: 0 8px 25px rgba(2, 132, 199, 0.2);
+        }
+
+        .engineer-avatar-fallback {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            background: var(--gradient);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 3rem;
+            border: 4px solid rgba(2, 132, 199, 0.3);
+            box-shadow: 0 8px 25px rgba(2, 132, 199, 0.2);
+        }
+
+        .hidden { display: none !important; }
+
+        .engineer-name {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--primary-dark);
+            margin-bottom: 0.5rem;
+        }
+
+        .engineer-title {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+            max-width: 320px;
+        }
+
+        .engineer-contacts {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .engineer-contact-item {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 0.75rem 1rem;
+            background: #ffffff;
+            border-radius: 12px;
+            border: 1px solid rgba(2, 132, 199, 0.15);
+            text-decoration: none;
+            color: var(--text);
+            transition: all 0.3s;
+        }
+
+        .engineer-contact-item:hover {
+            background: rgba(14, 165, 233, 0.06);
+            border-color: var(--primary);
+            transform: translateX(-3px);
+        }
+
+        .engineer-contact-item i {
+            width: 40px;
+            height: 40px;
+            background: var(--gradient);
+            color: white;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1rem;
+        }
+
+        .engineer-contact-item.whatsapp:hover { border-color: #25D366; }
+        .engineer-contact-item.whatsapp i { background: linear-gradient(135deg, #25D366, #128C7E); }
+
+        .engineer-contact-label {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            margin-bottom: 0.15rem;
+        }
+
+        .engineer-contact-value {
+            font-weight: 700;
+            color: var(--primary-dark);
+        }
+
+        .engineer-form-area {
+            padding: 2.5rem;
+        }
+
+        .engineer-form-area h3 {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--primary-dark);
+            margin-bottom: 1.5rem;
+        }
+
+        .engineer-form .form-group {
+            margin-bottom: 1rem;
+        }
+
+        .engineer-form label {
+            display: block;
+            font-weight: 600;
+            color: var(--text);
+            margin-bottom: 0.4rem;
+            font-size: 0.95rem;
+        }
+
+        .engineer-form input,
+        .engineer-form textarea {
+            width: 100%;
+            padding: 0.75rem 1rem;
+            border: 1px solid rgba(2, 132, 199, 0.25);
+            border-radius: 10px;
+            font-family: inherit;
+            font-size: 1rem;
+            transition: border 0.2s;
+        }
+
+        .engineer-form input:focus,
+        .engineer-form textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.15);
+        }
+
+        .engineer-form textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        .engineer-form .btn-submit {
+            width: 100%;
+            padding: 1rem 1.5rem;
+            background: var(--gradient);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-family: inherit;
+            font-size: 1.1rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .engineer-form .btn-submit:hover {
+            opacity: 0.95;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(2, 132, 199, 0.35);
+        }
+
+        .engineer-map {
+            margin-top: 2rem;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid rgba(2, 132, 199, 0.2);
+            height: 200px;
+        }
+
+        .engineer-map iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .engineer-location {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-top: 1rem;
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        .engineer-location i {
+            color: var(--primary);
+        }
+
+        /* الفوتر */
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        footer strong {
+            color: var(--primary-dark);
+        }
+
+        /* متجاوب */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.75rem;
+            }
+
+            .package-header h2 {
+                font-size: 1.5rem;
+            }
+
+            .package-price {
+                font-size: 2.25rem;
+            }
+
+            .details-table th,
+            .details-table td {
+                padding: 0.75rem 1rem;
+                font-size: 0.95rem;
+            }
+
+            .details-table th {
+                width: 40%;
+            }
+
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .engineer-profile,
+            .engineer-form-area {
+                padding: 1.5rem;
+            }
+
+            .engineer-avatar {
+                width: 110px;
+                height: 110px;
+            }
+
+            .engineer-map {
+                height: 180px;
+            }
+
+            .container {
+                padding: 1rem;
+            }
+        }
+
+        /* طباعة */
+        @media print {
+            body { background: white; color: #1e293b; }
+            .bg-pattern { display: none; }
+            .package-card { border: 1px solid #bae6fd; background: white; box-shadow: none; }
+            .package-header { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+            .details-table tr:hover { background: none; }
+            .feature-item { border: 1px solid #bae6fd; background: #f0f9ff; }
+        }
+    </style>
+</head>
+<body>
+    <div class="bg-pattern"></div>
+    <div class="container">
+        <header>
+            <span class="badge"><i class="fas fa-cubes"></i> الباقات الأساسية والمتقدمة والشاملة</span>
+            <h1>تعرفة الموقع المؤسسي البحثي</h1>
+            <p>Afya African Maternal Research & Innovation — عروض احترافية لبناء حضوركم الرقمي</p>
+        </header>
+
+        <article class="package-card">
+            <div class="package-header">
+                <h2>باقة الانطلاقة المؤسسية</h2>
+                <div class="package-price">1,200 <span>دولار</span></div>
+                <p class="package-type"><i class="fas fa-globe"></i> موقع مؤسسي بحثي احترافي</p>
+            </div>
+
+            <div class="purpose-section">
+                <h3 class="section-title"><i class="fas fa-bullseye"></i> الغرض</h3>
+                <p class="purpose-text">
+                    هذه الباقة لتناسب احتياج منظمتكم في نشر البحوث بشكل منظم واحترافي، مع تسهيل التبرع ودعم المنظمة من خلال موقع رسمي موثوق يعكس هويتها المؤسسية.
+                    سيكون التصميم رسميًا وبسيطًا مستلهمًا من أسلوب مواقع المنظمات الكبرى مثل منظمة الصحة العالمية، بما يخدم جمهوركم المستهدف من الباحثين والمؤسسات.
+                    النتيجة هي موقع واضح، محترف، وسهل الإدارة يساعدكم على عرض المعرفة، بناء الثقة، وتحسين وصول الداعمين والمهتمين إلى المنظمة.
+                </p>
+            </div>
+
+            <div class="details-section">
+                <h3 class="section-title"><i class="fas fa-list-check"></i> تفاصيل الباقة</h3>
+                <table class="details-table">
+                    <tr>
+                        <th><i class="fas fa-tag"></i> اسم الباقة</th>
+                        <td>باقة الانطلاقة المؤسسية</td>
+                    </tr>
+                    <tr class="highlight-row">
+                        <th><i class="fas fa-dollar-sign"></i> السعر</th>
+                        <td>1,200 دولار</td>
+                    </tr>
+                    <tr>
+                        <th><i class="fas fa-building"></i> نوع الموقع</th>
+                        <td>موقع مؤسسي بحثي احترافي</td>
+                    </tr>
+                    <tr>
+                        <th><i class="fas fa-puzzle-piece"></i> المنصة</th>
+                        <td>WordPress</td>
+                    </tr>
+                    <tr>
+                        <th><i class="fas fa-language"></i> اللغة الأساسية</th>
+                        <td>الإنجليزية</td>
+                    </tr>
+                    <tr>
+                        <th><i class="fas fa-calendar-check"></i> مدة التنفيذ</th>
+                        <td>30 يوم</td>
+                    </tr>
+                    <tr>
+                        <th><i class="fas fa-bullseye"></i> الهدف الرئيسي</th>
+                        <td>نشر البحوث، تسهيل التبرع، دعم حضور المنظمة الرقمي</td>
+                    </tr>
+                    <tr>
+                        <th><i class="fas fa-users"></i> الجمهور المستهدف</th>
+                        <td>الباحثون والمؤسسات</td>
+                    </tr>
+                    <tr>
+                        <th><i class="fas fa-palette"></i> أسلوب التصميم</th>
+                        <td>رسمي، بسيط، مشابه لمواقع المنظمات الدولية</td>
+                    </tr>
+                </table>
+            </div>
+
+            <div class="features-section">
+                <h3 class="section-title"><i class="fas fa-gem"></i> ما تشمله الباقة</h3>
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-home"></i></div>
+                        <span class="feature-text">تصميم رئيسية احترافية تعكس رسالة المنظمة</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-sitemap"></i></div>
+                        <span class="feature-text">الصفحات: الرئيسية، عن المنظمة، البحوث، البرامج والمشاريع، المنشورات، تواصل معنا</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-book-open"></i></div>
+                        <span class="feature-text">قسم مخصص للبحوث مع رفع وعرض ملفات PDF</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-folder-tree"></i></div>
+                        <span class="feature-text">عرض البرامج والمشاريع الخاصة بالمنظمة</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-newspaper"></i></div>
+                        <span class="feature-text">إدارة ونشر التحديثات والمنشورات</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-heart"></i></div>
+                        <span class="feature-text">وسيلة تبرع عبر واتساب وبيانات الحساب البنكي</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-envelope"></i></div>
+                        <span class="feature-text">نموذج اشتراك عبر البريد الإلكتروني</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-sliders"></i></div>
+                        <span class="feature-text">لوحة تحكم سهلة وصلاحيات متعددة للمستخدمين</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-arrows-rotate"></i></div>
+                        <span class="feature-text">نقل المحتوى الأساسي من الموقع السابق</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-paint-brush"></i></div>
+                        <span class="feature-text">تطبيق الهوية البصرية الجاهزة للمنظمة</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-mobile-screen"></i></div>
+                        <span class="feature-text">تصميم متجاوب للجوال والتابلت والكمبيوتر</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-magnifying-glass"></i></div>
+                        <span class="feature-text">تهيئة أساسية لمحركات البحث SEO</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-bolt"></i></div>
+                        <span class="feature-text">تحسين أساسي للسرعة وتجربة التصفح</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-server"></i></div>
+                        <span class="feature-text">تنصيب وربط الموقع على الاستضافة والدومين</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-headset"></i></div>
+                        <span class="feature-text">دعم فني أولي لمدة ثلاثة أشهر</span>
+                    </div>
+                </div>
+            </div>
+        </article>
+
+        <!-- الباقة المتقدمة -->
+        <article class="package-card advanced">
+            <div class="package-header">
+                <span class="package-badge"><i class="fas fa-crown"></i> المتقدمة</span>
+                <h2>باقة النمو المؤسسي</h2>
+                <div class="package-price">1,570 <span>دولار</span></div>
+                <p class="package-type"><i class="fas fa-rocket"></i> موقع مؤسسي بحثي احترافي متقدم</p>
+            </div>
+
+            <div class="purpose-section">
+                <h3 class="section-title"><i class="fas fa-bullseye"></i> الغرض</h3>
+                <p class="purpose-text">
+                    هذه الباقة للمنظمات التي تحتاج إلى حضور رقمي أكثر قوة وتنظيمًا، بحيث لا يقتصر الموقع على نشر البحوث فقط، بل يساعد أيضًا في تسهيل التبرع، إبراز المشاريع والأنشطة، وتعزيز ثقة الباحثين والمؤسسات في المنظمة.
+                    سيكون الموقع بتصميم رسمي احترافي مستوحى من أسلوب المنظمات الدولية مثل منظمة الصحة العالمية، مع مساحة أكبر لتنظيم المحتوى وإبرازه بصورة أقوى.
+                    هذه الباقة تمنح المنظمة موقعًا أكثر اكتمالًا ومرونة، يسهل إدارته ويخدم أهدافها الحالية مع جاهزية أفضل للتوسع المستقبلي.
+                </p>
+            </div>
+
+            <div class="details-section">
+                <h3 class="section-title"><i class="fas fa-list-check"></i> تفاصيل الباقة</h3>
+                <table class="details-table">
+                    <tr>
+                        <th><i class="fas fa-tag"></i> اسم الباقة</th>
+                        <td>باقة النمو المؤسسي</td>
+                    </tr>
+                    <tr class="highlight-row">
+                        <th><i class="fas fa-dollar-sign"></i> السعر</th>
+                        <td>1,570 دولار</td>
+                    </tr>
+                    <tr>
+                        <th><i class="fas fa-building"></i> نوع الموقع</th>
+                        <td>موقع مؤسسي بحثي احترافي متقدم</td>
+                    </tr>
+                    <tr>
+                        <th><i class="fas fa-puzzle-piece"></i> المنصة</th>
+                        <td>WordPress</td>
+                    </tr>
+                    <tr>
+                        <th><i class="fas fa-language"></i> اللغة الأساسية</th>
+                        <td>الإنجليزية ودعم التوسع لتعدد اللغات مستقبلاً</td>
+                    </tr>
+                    <tr>
+                        <th><i class="fas fa-calendar-check"></i> مدة التنفيذ</th>
+                        <td>38 يوم</td>
+                    </tr>
+                    <tr>
+                        <th><i class="fas fa-bullseye"></i> الهدف الرئيسي</th>
+                        <td>نشر البحوث، تسهيل التبرع، إبراز الأنشطة والمشاريع، وتعزيز حضور المنظمة</td>
+                    </tr>
+                    <tr>
+                        <th><i class="fas fa-users"></i> الجمهور المستهدف</th>
+                        <td>الباحثون والمؤسسات</td>
+                    </tr>
+                    <tr>
+                        <th><i class="fas fa-palette"></i> أسلوب التصميم</th>
+                        <td>رسمي احترافي مستوحى من مواقع المنظمات الدولية</td>
+                    </tr>
+                </table>
+            </div>
+
+            <div class="features-section">
+                <h3 class="section-title"><i class="fas fa-gem"></i> ما تشمله الباقة</h3>
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-home"></i></div>
+                        <span class="feature-text">تصميم رئيسية أكثر تفصيلًا وتنظيمًا لإبراز رسالة المنظمة ومحتواها</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-sitemap"></i></div>
+                        <span class="feature-text">حتى 7 صفحات: الرئيسية، عن المنظمة، البحوث، البرامج والمشاريع، المنشورات، المصادر، تواصل معنا</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-book-open"></i></div>
+                        <span class="feature-text">قسم بحوث احترافي منظم مع رفع وعرض ملفات PDF</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-folder-tree"></i></div>
+                        <span class="feature-text">عرض البرامج والمشاريع بصورة أوضح وأكثر تنظيمًا</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-newspaper"></i></div>
+                        <span class="feature-text">إدارة ونشر التحديثات والمنشورات بشكل احترافي</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-book"></i></div>
+                        <span class="feature-text">قسم مخصص للمصادر والمراجع</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-heart"></i></div>
+                        <span class="feature-text">وسيلة تبرع عبر واتساب وبيانات الحساب البنكي</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-envelope"></i></div>
+                        <span class="feature-text">نموذج اشتراك بريدي مع ربط أساسي</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-sliders"></i></div>
+                        <span class="feature-text">لوحة تحكم شاملة وصلاحيات متعددة بتقسيم أوضح للإدارة</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-arrows-rotate"></i></div>
+                        <span class="feature-text">نقل المحتوى من الموقع السابق بشكل منظم</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-paint-brush"></i></div>
+                        <span class="feature-text">تطبيق كامل للهوية البصرية</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-mobile-screen"></i></div>
+                        <span class="feature-text">تصميم متجاوب للجوال والتابلت والكمبيوتر</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-magnifying-glass"></i></div>
+                        <span class="feature-text">تهيئة محسنة لمحركات البحث SEO</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-bolt"></i></div>
+                        <span class="feature-text">تحسين أفضل للسرعة وتجربة الاستخدام</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-shield-halved"></i></div>
+                        <span class="feature-text">إعدادات حماية أساسية إضافية</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-file-lines"></i></div>
+                        <span class="feature-text">نموذج تواصل احترافي</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-graduation-cap"></i></div>
+                        <span class="feature-text">شرح أساسي وإدارة الموقع + تدريب كامل</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-server"></i></div>
+                        <span class="feature-text">تنصيب وربط الموقع على الاستضافة والدومين</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-headset"></i></div>
+                        <span class="feature-text">دعم فني لمدة 6 أشهر</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-wrench"></i></div>
+                        <span class="feature-text">صيانة مجانية لمدة 3 أشهر</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-plus"></i></div>
+                        <span class="feature-text">إضافة وتعديلات مجانية لمدة شهر</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-at"></i></div>
+                        <span class="feature-text">3 بريد إلكتروني احترافي مجاناً</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="purpose-section" style="border-top: 1px solid rgba(2, 132, 199, 0.12);">
+                <h3 class="section-title"><i class="fas fa-quote-right"></i> ملخص</h3>
+                <p class="purpose-text">
+                    باقة النمو المؤسسي مناسبة للمنظمات التي ترغب في موقع أكثر شمولًا ووضوحًا لعرض البحوث والمشاريع والمنشورات، مع تسهيل التبرع وبناء حضور رقمي أكثر ثقة واحترافية. كما تمنحكم هذه الباقة هيكلًا أفضل لإدارة المحتوى والوصول إلى جمهوركم المستهدف من الباحثين والمؤسسات بطريقة أكثر فاعلية.
+                </p>
+                <p class="purpose-text" style="margin-top: 1rem; font-weight: 700; color: var(--primary-dark);">
+                    قيمة الباقة: 1,570 دولار
+                </p>
+            </div>
+        </article>
+
+        <!-- الباقة الشاملة -->
+        <article class="package-card premium">
+            <div class="package-header">
+                <span class="package-badge premium-badge"><i class="fas fa-gem"></i> الشاملة</span>
+                <h2>باقة التميز المؤسسي</h2>
+                <div class="package-price">2,100 <span>دولار</span></div>
+                <p class="package-type"><i class="fas fa-award"></i> موقع مؤسسي بحثي احترافي متكامل</p>
+            </div>
+
+            <div class="purpose-section">
+                <h3 class="section-title"><i class="fas fa-bullseye"></i> الغرض</h3>
+                <p class="purpose-text">
+                    صُممت هذه الباقة للمنظمات التي تسعى إلى حضور رقمي متكامل واحترافي يعكس مكانتها ويخدم أهدافها بوضوح، من خلال نشر البحوث بصورة منظمة، إبراز المشاريع والأنشطة، وتسهيل التبرع ودعم المنظمة عبر تجربة استخدام موثوقة وسهلة.
+                    سيكون الموقع بتصميم رسمي مخصص مستوحى من أسلوب المنظمات الدولية الكبرى مثل منظمة الصحة العالمية، مع عناية أكبر بتنظيم المحتوى وإبراز الرسالة المؤسسية بشكل أقوى.
+                    هذه الباقة تمنح المنظمة موقعًا أكثر اكتمالًا وتميزًا، جاهزًا لبناء الثقة مع الباحثين والمؤسسات، ودعم نموها الرقمي بصورة احترافية.
+                </p>
+            </div>
+
+            <div class="details-section">
+                <h3 class="section-title"><i class="fas fa-list-check"></i> تفاصيل الباقة</h3>
+                <table class="details-table">
+                    <tr>
+                        <th><i class="fas fa-tag"></i> اسم الباقة</th>
+                        <td>باقة التميز المؤسسي</td>
+                    </tr>
+                    <tr class="highlight-row">
+                        <th><i class="fas fa-dollar-sign"></i> السعر</th>
+                        <td>2,100 دولار</td>
+                    </tr>
+                    <tr>
+                        <th><i class="fas fa-building"></i> نوع الموقع</th>
+                        <td>موقع مؤسسي بحثي احترافي متكامل</td>
+                    </tr>
+                    <tr>
+                        <th><i class="fas fa-puzzle-piece"></i> المنصة</th>
+                        <td>WordPress قابل للربط والتكامل مع أنظمة المنظمات العالمية</td>
+                    </tr>
+                    <tr>
+                        <th><i class="fas fa-language"></i> اللغة الأساسية</th>
+                        <td>الإنجليزية ودعم تعدد اللغات المتقدم بتقنيات الذكاء الصناعي</td>
+                    </tr>
+                    <tr>
+                        <th><i class="fas fa-calendar-check"></i> مدة التنفيذ</th>
+                        <td>60 يوم على الأقل وقد تمد إلى 80 يوم كحد أقصى</td>
+                    </tr>
+                    <tr>
+                        <th><i class="fas fa-bullseye"></i> الهدف الرئيسي</th>
+                        <td>نشر البحوث، تسهيل التبرع، إبراز الأنشطة والمشاريع، وتعزيز الحضور المؤسسي للمنظمة</td>
+                    </tr>
+                    <tr>
+                        <th><i class="fas fa-users"></i> الجمهور المستهدف</th>
+                        <td>الباحثون والمؤسسات وقابل للتوسع</td>
+                    </tr>
+                    <tr>
+                        <th><i class="fas fa-palette"></i> أسلوب التصميم</th>
+                        <td>تصميم رسمي مخصص مستوحى من مواقع المنظمات الدولية مع تحكم شامل حسب طلبكم</td>
+                    </tr>
+                </table>
+            </div>
+
+            <div class="features-section">
+                <h3 class="section-title"><i class="fas fa-gem"></i> ما تشمله الباقة</h3>
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-home"></i></div>
+                        <span class="feature-text">تصميم رئيسية متقدمة تبرز رسالة المنظمة والبحوث والأنشطة بشكل احترافي ويسهل عملية التبرع</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-sitemap"></i></div>
+                        <span class="feature-text">حتى 10 صفحات على الأقل + دعم التوسع: الرئيسية، عن المنظمة، البحوث، البرامج والمشاريع، المنشورات، المصادر، تواصل معنا + صفحات إضافية</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-book-open"></i></div>
+                        <span class="feature-text">قسم بحثي متكامل ومنظم لعرض البحوث بصورة احترافية متجاوبة</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-file-pdf"></i></div>
+                        <span class="feature-text">رفع وعرض وتحميل ملفات PDF بشكل منظم مع إمكانية مشاركة فورية على وسائل التواصل</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-folder-tree"></i></div>
+                        <span class="feature-text">عرض البرامج والمشاريع بصورة أكثر عمقًا ووضوحًا وجاذبية</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-newspaper"></i></div>
+                        <span class="feature-text">إدارة ونشر التحديثات والمنشورات باحترافية</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-book"></i></div>
+                        <span class="feature-text">قسم مخصص للمصادر والمراجع</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-heart"></i></div>
+                        <span class="feature-text">وسيلة تبرع عبر واتساب وبيانات الحساب البنكي</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-envelope"></i></div>
+                        <span class="feature-text">نموذج اشتراك بريدي مع ربط احترافي</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-sliders"></i></div>
+                        <span class="feature-text">لوحة تحكم شاملة وسهلة لإدارة كامل محتوى الموقع</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-user-shield"></i></div>
+                        <span class="feature-text">صلاحيات متعددة وفق الأدوار الإدارية</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-arrows-rotate"></i></div>
+                        <span class="feature-text">نقل المحتوى من الموقع السابق بصورة أشمل وأكثر تنظيمًا</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-paint-brush"></i></div>
+                        <span class="feature-text">تطبيق احترافي كامل للهوية البصرية</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-mobile-screen"></i></div>
+                        <span class="feature-text">تصميم متجاوب بالكامل للجوال والتابلت والكمبيوتر</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-magnifying-glass"></i></div>
+                        <span class="feature-text">تهيئة متقدمة لمحركات البحث SEO</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-bolt"></i></div>
+                        <span class="feature-text">تحسين متقدم للسرعة والأداء وتجربة التصفح</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-shield-halved"></i></div>
+                        <span class="feature-text">إعدادات حماية وتحسينات أمان أعلى</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-file-lines"></i></div>
+                        <span class="feature-text">نماذج تواصل واشتراك منظمة واحترافية</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-hand-pointer"></i></div>
+                        <span class="feature-text">تحسين تجربة الاستخدام والوصول إلى المحتوى بشكل أوضح</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-graduation-cap"></i></div>
+                        <span class="feature-text">شرح وتدريب على إدارة الموقع بعد التسليم</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-server"></i></div>
+                        <span class="feature-text">تنصيب وربط الموقع على الاستضافة والدومين</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-headset"></i></div>
+                        <span class="feature-text">دعم فني شامل لمدة سنة كاملة</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-wrench"></i></div>
+                        <span class="feature-text">صيانة مجانية لمدة 6 أشهر من تاريخ التسليم</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-plus"></i></div>
+                        <span class="feature-text">إضافة وتعديلات مجانية لمدة 6 أشهر</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-at"></i></div>
+                        <span class="feature-text">5 بريد إلكتروني احترافي مجاناً</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="purpose-section" style="border-top: 1px solid rgba(2, 132, 199, 0.12);">
+                <h3 class="section-title"><i class="fas fa-quote-right"></i> ملخص القيمة</h3>
+                <p class="purpose-text">
+                    باقة التميز المؤسسي للحضور الرقمي المتكامل — نشر البحوث، إبراز المشاريع، تسهيل التبرع، مع دعم فني سنة كاملة، صيانة وإضافات 6 أشهر، و5 بريد احترافي.
+                </p>
+                <p class="purpose-text" style="margin-top: 1rem; font-weight: 700; color: var(--primary-dark);">
+                    قيمة الباقة: 2,100 دولار
+                </p>
+            </div>
+        </article>
+
+        <!-- قسم المهندس -->
+        <section class="engineer-section">
+            <h2><i class="fas fa-user-hard-hat"></i> أنا المهندس</h2>
+            <div class="engineer-card">
+                <div class="engineer-profile">
+                    <div class="engineer-avatar-wrap">
+                        <img src="1.jpg" alt="ادم عبدالله محمد عبدالجليل" class="engineer-avatar" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
+                        <div class="engineer-avatar-fallback hidden"><i class="fas fa-user"></i></div>
+                    </div>
+                    <h3 class="engineer-name">ادم عبدالله محمد عبدالجليل</h3>
+                    <p class="engineer-title">مهندس برمجيات ومطور مواقع إلكترونية. أساعد المؤسسات والشركات والمنظمات في بناء مواقع إلكترونية احترافية تليق بهم، تجذب عملاءهم، تدعم أهدافها، وتصل رسائلها وتبيّن احترافيتهم وارتقاءهم الرقمي.</p>
+                    <div class="engineer-contacts">
+                        <a href="https://wa.me/249966387503" target="_blank" rel="noopener" class="engineer-contact-item whatsapp">
+                            <i class="fab fa-whatsapp"></i>
+                            <div>
+                                <span class="engineer-contact-label">واتساب</span>
+                                <span class="engineer-contact-value">+249 966 387 503</span>
+                            </div>
+                        </a>
+                        <a href="mailto:adamabdalla0759@gmail.com" class="engineer-contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <span class="engineer-contact-label">البريد الإلكتروني</span>
+                                <span class="engineer-contact-value">adamabdalla0759@gmail.com</span>
+                            </div>
+                        </a>
+                        <a href="tel:+256709065416" class="engineer-contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <span class="engineer-contact-label">رقم الاتصال</span>
+                                <span class="engineer-contact-value">+256 709 065 416</span>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="engineer-location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>كمبالا، العاصمة — أوغندا</span>
+                    </div>
+                    <div class="engineer-map">
+                        <iframe src="https://maps.google.com/maps?q=Kampala%2C%20Uganda&t=k&z=12&ie=UTF8&iwloc=&output=embed" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="كمبالا، أوغندا"></iframe>
+                    </div>
+                </div>
+                <div class="engineer-form-area">
+                    <h3><i class="fas fa-paper-plane"></i> تواصل معي</h3>
+                    <form class="engineer-form" action="https://formsubmit.co/adamabdalla0759@gmail.com" method="POST" target="_blank">
+                        <input type="hidden" name="_subject" value="رسالة جديدة من صفحة التعرفة">
+                        <input type="hidden" name="_captcha" value="false">
+                        <input type="text" name="_honey" style="display:none">
+                        <div class="form-group">
+                            <label for="name">الاسم</label>
+                            <input type="text" id="name" name="name" required placeholder="أدخل اسمك">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">البريد الإلكتروني</label>
+                            <input type="email" id="email" name="email" required placeholder="example@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">الموضوع</label>
+                            <input type="text" id="subject" name="subject" placeholder="موضوع الرسالة">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">الرسالة</label>
+                            <textarea id="message" name="message" required placeholder="اكتب رسالتك هنا..."></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit"><i class="fas fa-paper-plane"></i> إرسال</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p><strong>Afya African Maternal Research & Innovation</strong> — بناء حضوركم الرقمي باحترافية وثقة</p>
+            <p style="margin-top: 0.5rem; font-size: 0.85rem;">الانطلاقة 1,200$ | النمو 1,570$ | التميز 2,100$</p>
+        </footer>
+    </div>
+</body>
+</html>
